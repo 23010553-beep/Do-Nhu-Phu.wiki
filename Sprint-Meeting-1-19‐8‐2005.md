@@ -262,7 +262,7 @@ echo "The sum is: $result";
 * Tích hợp mạnh mẽ với CSDL và framework → nâng cao hiệu quả và tốc độ phát triển phần mềm.
 ## User story 2
 ### Giới thiệu về Laravel
-**1. Laravel là gì?**
+### 1. Laravel là gì?
 
 * Laravel là một framework PHP mã nguồn mở, do Taylor Otwell phát triển.
 
@@ -272,7 +272,7 @@ echo "The sum is: $result";
 
 * Hướng đến developer-friendly: cú pháp rõ ràng, dễ đọc, tài liệu chi tiết, hỗ trợ triển khai và bảo trì ứng dụng.
 
-**2. Các tính năng nổi bật của Laravel**
+### 2. Các tính năng nổi bật của Laravel
 
 * Kiến trúc MVC
 
@@ -306,7 +306,7 @@ echo "The sum is: $result";
 
 >* Quản lý, chạy lệnh và bảo trì ứng dụng.
 
-**3. Ưu điểm của Laravel**
+### 3. Ưu điểm của Laravel
 
 * Dễ học, dễ dùng → phù hợp cho cả người mới bắt đầu.
 
