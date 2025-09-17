@@ -5,4 +5,4 @@
 ### 2 Cú pháp PHP
 ### 3 Cấu trúc điều khiển
 ### 4 Hàm
-### 5 Vai trò của PHP trong phát triển ứng dụng web
+### **************5 Vai trò của PHP trong phát triển ứng dụng web**************
