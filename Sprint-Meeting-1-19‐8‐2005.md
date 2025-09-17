@@ -260,3 +260,4 @@ echo "The sum is: $result";
 * Giúp hiện thực hóa từ trang web nhỏ đến hệ thống lớn.
 
 * Tích hợp mạnh mẽ với CSDL và framework → nâng cao hiệu quả và tốc độ phát triển phần mềm.
+## User story 2
