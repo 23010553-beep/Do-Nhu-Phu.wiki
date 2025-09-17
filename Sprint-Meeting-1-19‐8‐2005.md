@@ -1,4 +1,3 @@
-
 # User Story 1
 
 ### PHP
@@ -41,7 +40,7 @@ Copy code
    echo $x;
    echo $y;
 ?>
-1.3 Cấu trúc điều khiển
+### 1.3 Cấu trúc điều khiển
 PHP hỗ trợ các cấu trúc điều khiển cơ bản:
 
 Câu lệnh rẽ nhánh: if, else, elseif, switch.
@@ -57,7 +56,7 @@ Copy code
       echo "Số: $i <br>";
    }
 ?>
-1.4 Hàm trong PHP
+### 1.4 Hàm trong PHP
 Hàm được khai báo bằng từ khóa function.
 
 Có thể truyền tham số và giá trị trả về.
@@ -74,7 +73,7 @@ Copy code
 ?>
 PHP hỗ trợ type hinting (PHP 7+) và union types / nullable types (PHP 8+).
 
-1.5 Vai trò của PHP trong phát triển ứng dụng web
+### 1.5 Vai trò của PHP trong phát triển ứng dụng web
 Xử lý logic phía backend: quản lý session, cookie, form.
 
 Kết nối và thao tác với cơ sở dữ liệu (MySQL, PostgreSQL...).
@@ -83,8 +82,8 @@ Bảo mật ứng dụng: hỗ trợ cơ chế chống SQL Injection, XSS, CSRF.
 
 Tạo nền tảng cho các framework mạnh mẽ như Laravel.
 
-User Story 2
-Laravel
+# User Story 2
+## Laravel
 Giới thiệu về Laravel
 Laravel là framework PHP phổ biến, sử dụng mô hình MVC (Model – View – Controller).
 
@@ -108,5 +107,4 @@ Cộng đồng lớn, tài liệu phong phú.
 
 Dễ mở rộng và bảo trì.
 
-yaml
-Copy code
+
