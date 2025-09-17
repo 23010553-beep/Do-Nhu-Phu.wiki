@@ -132,7 +132,7 @@ if ($number > 50) {
 👉 Nếu $number = 100 → in ra: Number is greater than 50
 👉 Nếu $number = 50 → in ra: Number is 50
 
-### 3.2. Vòng lặp for
+**3.2. Vòng lặp for**
 
 Chạy một đoạn code lặp lại nhiều lần dựa trên giá trị biến đếm.
 
