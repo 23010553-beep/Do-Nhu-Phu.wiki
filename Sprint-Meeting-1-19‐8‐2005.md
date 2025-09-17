@@ -17,12 +17,9 @@
 <?php
    // code
 ?>
-Một file .php có thể chứa cả mã HTML và PHP.
+### Một file .php có thể chứa cả mã HTML và PHP.
 
 Ví dụ:
-
-php
-Copy code
 <!DOCTYPE html>
 <html>
    <body>
@@ -32,12 +29,9 @@ Copy code
       ?>
    </body>
 </html>
-Biến trong PHP bắt đầu bằng ký hiệu $, phân biệt chữ hoa và chữ thường.
+### Biến trong PHP bắt đầu bằng ký hiệu $, phân biệt chữ hoa và chữ thường.
 
 Ví dụ:
-
-php
-Copy code
 <?php
    $x = 5;
    $y = "Hello";
