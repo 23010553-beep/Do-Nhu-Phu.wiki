@@ -261,3 +261,59 @@ echo "The sum is: $result";
 
 * Tích hợp mạnh mẽ với CSDL và framework → nâng cao hiệu quả và tốc độ phát triển phần mềm.
 ## User story 2
+Giới thiệu về Laravel
+**1. Laravel là gì?**
+
+* Laravel là một framework PHP mã nguồn mở, do Taylor Otwell phát triển.
+
+* Được thiết kế để xây dựng ứng dụng web theo mô hình MVC (Model – View – Controller).
+
+* Dựa trên Symfony framework, giúp việc phát triển MVC trong PHP trở nên dễ dàng hơn.
+
+* Hướng đến developer-friendly: cú pháp rõ ràng, dễ đọc, tài liệu chi tiết, hỗ trợ triển khai và bảo trì ứng dụng.
+
+**2. Các tính năng nổi bật của Laravel**
+
+* Kiến trúc MVC
+
+> Tách riêng dữ liệu (Model), giao diện (View) và xử lý logic (Controller).
+
+> Giúp code có tổ chức, dễ bảo trì, tái sử dụng.
+
+* Eloquent ORM
+
+> Cung cấp Object Relational Mapping (ORM).
+
+> Cho phép làm việc với cơ sở dữ liệu thông qua các class/model thay vì viết SQL trực tiếp.
+
+* Blade Templating Engine
+
+> Template engine mạnh mẽ và dễ dùng.
+
+> Hỗ trợ viết giao diện động với cú pháp đơn giản, gọn gàng.
+
+* Authentication & Authorization
+
+> Tích hợp sẵn hệ thống đăng nhập/xác thực và phân quyền người dùng.
+
+> Hỗ trợ mã hóa mật khẩu, chống XSS, chống SQL Injection.
+
+* Artisan CLI
+
+> Công cụ dòng lệnh mạnh mẽ để:
+
+>* Tạo code tự động (model, controller, migration, …).
+
+>* Quản lý, chạy lệnh và bảo trì ứng dụng.
+
+**3. Ưu điểm của Laravel**
+
+* Dễ học, dễ dùng → phù hợp cho cả người mới bắt đầu.
+
+* Cộng đồng lớn, hỗ trợ mạnh mẽ.
+
+* Kho packages phong phú, dễ dàng mở rộng.
+
+* Hiệu năng và khả năng mở rộng cao → xử lý lượng lớn người dùng.
+
+* Bảo mật tốt với nhiều tính năng tích hợp sẵn.
