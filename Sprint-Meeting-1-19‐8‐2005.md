@@ -29,6 +29,7 @@ Ví dụ:
       ?>
    </body>
 </html>
+
 ### Biến trong PHP bắt đầu bằng ký hiệu $, phân biệt chữ hoa và chữ thường.
 
 Ví dụ:
