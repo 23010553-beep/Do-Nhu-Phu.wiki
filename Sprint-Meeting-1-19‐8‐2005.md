@@ -1,6 +1,6 @@
 
 # **User story 1**
-###  **Nội dung:**
+##  **Nội dung:**
 1.  Giới thiệu PHP
 
 2.  Cú pháp PHP
@@ -261,7 +261,7 @@ echo "The sum is: $result";
 
 * Tích hợp mạnh mẽ với CSDL và framework → nâng cao hiệu quả và tốc độ phát triển phần mềm.
 # User story 2
-### Giới thiệu về Laravel
+## Giới thiệu về Laravel
 ### 1. Laravel là gì?
 
 * Laravel là một framework PHP mã nguồn mở, do Taylor Otwell phát triển.
