@@ -18,21 +18,21 @@ Route::get('/', function () {
 ```
 ### 3. Cấu trúc thư mục Route
 
-Các route trong Laravel được định nghĩa trong thư mục routes/.
+* Các route trong Laravel được định nghĩa trong thư mục routes/.
 
-Hai file quan trọng:
+* Hai file quan trọng:
 
-web.php
+* * **web.php**
 
-Chứa các route dành cho giao diện web.
+* * * Chứa các route dành cho giao diện web.
 
-Tích hợp session state và CSRF protection.
+* * * Tích hợp session state và CSRF protection.
 
-api.php
+* * **api.php**
 
-Chứa các route dành cho API, stateless (không có session).
+* * * Chứa các route dành cho API, stateless (không có session).
 
-Có thể tích hợp thêm authentication và authorization cho API.
+* * * Có thể tích hợp thêm authentication và authorization cho API.
 
 👉 Tóm lại:
 
