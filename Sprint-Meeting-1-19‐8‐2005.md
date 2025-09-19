@@ -1,5 +1,5 @@
 
-## **User story 1**
+# **User story 1**
 ###  **Nội dung:**
 1.  Giới thiệu PHP
 
@@ -260,7 +260,7 @@ echo "The sum is: $result";
 * Giúp hiện thực hóa từ trang web nhỏ đến hệ thống lớn.
 
 * Tích hợp mạnh mẽ với CSDL và framework → nâng cao hiệu quả và tốc độ phát triển phần mềm.
-## User story 2
+# User story 2
 ### Giới thiệu về Laravel
 ### 1. Laravel là gì?
 
