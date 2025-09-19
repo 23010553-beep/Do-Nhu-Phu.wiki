@@ -22,53 +22,54 @@ Route::get('/', function () {
 
 * Hai file quan trọng:
 
-* * **web.php**
+> * **web.php**
 
-* * * Chứa các route dành cho giao diện web.
+> > * Chứa các route dành cho giao diện web.
 
-* * * Tích hợp session state và CSRF protection.
+> > * Tích hợp session state và CSRF protection.
 
-* * **api.php**
+> * **api.php**
 
-* * * Chứa các route dành cho API, stateless (không có session).
+> > * Chứa các route dành cho API, stateless (không có session).
 
-* * * Có thể tích hợp thêm authentication và authorization cho API.
+> > * Có thể tích hợp thêm authentication và authorization cho API.
 
 👉 Tóm lại:
 
-web.php → xử lý request từ trình duyệt.
+* web.php → xử lý request từ trình duyệt.
 
-api.php → đóng vai trò data provider cho API.
+* api.php → đóng vai trò data provider cho API.
 
 ### 4. Ví dụ định nghĩa Route
+```php
 // Trong web.php
 Route::get('/user', function () {
     return 'User will be loaded';
 });
+```
 
-
-Khởi động server bằng Artisan CLI:
-
+* Khởi động server bằng Artisan CLI:
+```php
 php artisan serve
+```
 
+* Mặc định server chạy tại http://localhost:8000.
 
-Mặc định server chạy tại http://localhost:8000.
-
-Truy cập http://localhost:8000/user sẽ thấy dòng User will be loaded.
+* Truy cập http://localhost:8000/user sẽ thấy dòng User will be loaded.
 
 ### 5. Trả về View trong Route
 
 Laravel cho phép trả về View thay vì chỉ trả về chuỗi:
-
+```php
 Route::get('/user', function () {
     return view('user');
 });
-
+```
 
 File view tương ứng nằm trong thư mục resources/views/ → user.blade.php.
 
 Ví dụ user.blade.php:
-
+```php
 <!DOCTYPE html>
 <html>
 <head>
@@ -78,12 +79,12 @@ Ví dụ user.blade.php:
     <h1>User is loaded</h1>
 </body>
 </html>
-
+```
 
 👉 Như vậy, route có thể:
 
-Trả về text.
+* Trả về text.
 
-Trả về HTML thông qua Blade template.
+* Trả về HTML thông qua Blade template.
 
-Hoặc trả về dữ liệu từ database (sẽ học trong phần tiếp theo).
+* Hoặc trả về dữ liệu từ database
