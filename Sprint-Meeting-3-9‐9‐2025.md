@@ -11,11 +11,11 @@
 * Để định nghĩa một route, Laravel cung cấp Route class với nhiều phương thức (GET, POST, PUT, DELETE...).
 
 Ví dụ: định nghĩa route GET trả về “Hello World”:
-
+```php
 Route::get('/', function () {
     return 'Hello World';
 });
-
+```
 ### 3. Cấu trúc thư mục Route
 
 Các route trong Laravel được định nghĩa trong thư mục routes/.
