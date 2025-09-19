@@ -206,3 +206,86 @@ php artisan db:seed
 * View profile.blade.php nhận dữ liệu từ Controller và render HTML.
 
 * Kết quả trả về cho người dùng.
+# **User story 7**
+## **Views in laravel**
+### 1. Khái niệm
+
+* Views trong Laravel chính là Blade templates, được dùng để sinh ra HTML hiển thị cho người dùng.
+
+* Blade là một templating engine đơn giản nhưng mạnh mẽ, cho phép viết HTML động trong ứng dụng Laravel.
+
+### 2. Sử dụng View trong Controller
+
+* Một View được trả về từ Controller method bằng hàm view().
+
+Cú pháp:
+```php
+return view('folder.file', ['variableName' => $value]);
+```
+
+* Tham số thứ nhất: đường dẫn tới file Blade (dùng dấu . thay cho /).
+
+* Tham số thứ hai: mảng dữ liệu cần truyền sang view.
+
+Ví dụ trong UserController:
+```php
+public function getUser($id)
+{
+    $user = User::find($id);
+    return view('user.profile', ['user' => $user]);
+}
+```
+### 3. Cấu trúc thư mục Views
+
+* Views nằm trong: resources/views/.
+
+* File Blade có phần mở rộng: .blade.php.
+
+Ví dụ:
+```php
+resources/
+ └── views/
+      └── user/
+           └── profile.blade.php
+```
+
+Trong file profile.blade.php:
+```php
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Profile</title>
+</head>
+<body>
+    <h1>{{ $user->name }}</h1>
+</body>
+</html>
+```
+
+👉 {{ $user->name }} chính là Blade syntax, giúp hiển thị dữ liệu được truyền từ Controller.
+
+### 4. Ưu điểm của Blade Template
+
+* Có thể nhúng PHP logic đơn giản bằng cú pháp @if, @foreach, @include, ...
+
+* Hỗ trợ template inheritance (kế thừa layout).
+
+* Dễ dàng mở rộng và tái sử dụng.
+
+* Ví dụ hiển thị điều kiện trong Blade:
+```php
+@if($user)
+    <h1>Welcome, {{ $user->name }}</h1>
+@else
+    <p>No user found.</p>
+@endif
+```
+### 5. Quy trình hoạt động
+
+* Route ánh xạ URL đến Controller.
+
+* Controller xử lý logic và trả về một View.
+
+* View (Blade file) render HTML với dữ liệu từ Controller.
+
+* Trình duyệt hiển thị kết quả cho người dùng.
